@@ -1,205 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Yashas V Giri: Python and C developer building automation, backend systems, and tools that solve real problems." />
-    <title>Yashas V Giri | Backend &amp; Automation</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <nav class="container nav" aria-label="Main">
-        <a class="brand" href="#top">~/<b>yashas</b>/portfolio</a>
-        <div class="nav-links">
-          <a href="#about">about</a>
-          <a href="#journey">git log</a>
-          <a href="#projects">projects</a>
-          <a href="#stack">stack</a>
-          <a href="#contact">contact</a>
-        </div>
-        <a class="nav-btn" href="mailto:y8shas@gmail.com">ping me</a>
-      </nav>
-    </header>
-
-    <main id="top">
-      <section class="hero container">
-        <div>
-          <p class="tag"><i></i>status: online, shipping</p>
-          <h1>Yashas V Giri<span>Python and C developer building automation systems, backend tools, and reliable software that solves real-world problems.</span></h1>
-          <p class="lead">CSE student at Dayananda Sagar College of Engineering, Bengaluru. I enjoy building practical automation, backend workflows, and system-level tools with Python and C, while constantly improving my engineering instincts through hands-on projects and problem solving.</p>
-          <div class="hero-actions">
-            <a class="primary-btn" href="#projects">$ ls projects/</a>
-            <a class="secondary-btn" href="mailto:y8shas@gmail.com">Email me</a>
-          </div>
-          <div class="social-row">
-            <a href="https://github.com/y8shas" target="_blank" rel="noreferrer">github</a>
-            <a href="https://linkedin.com/in/yashasvgiri" target="_blank" rel="noreferrer">linkedin</a>
-            <a href="https://instagram.com/y8shas" target="_blank" rel="noreferrer">instagram</a>
-          </div>
-        </div>
-
-        <div class="term" role="img" aria-label="Terminal showing a short profile of Yashas">
-          <div class="term-bar"><i></i><i></i><i></i><span>zsh: yashas@dsce</span></div>
-          <div class="term-body" id="term">
-            <p class="ln cmd">whoami</p>
-            <p class="ln out"><b>yashas-v-giri</b>, python &amp; c developer</p>
-            <p class="ln cmd">cat sysinfo</p>
-            <p class="ln out">loc      <b>Bengaluru, IN</b>
-uni      <b>DSCE, CSE '30</b>
-langs    <b>Python, C</b>
-infra    <b>Docker, Redis, Mongo, AWS</b>
-mode     <b>learning + building</b></p>
-            <p class="ln cmd">uptime</p>
-            <p class="ln out">tinkering since 2016, shipping ideas into working systems</p>
-            <p class="ln cmd">./open_to_work.sh</p>
-            <p class="ln out"><b>exit 0</b> internships, collabs, and interesting technical problems welcome</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="container section">
-        <p class="sec-label">// about</p>
-        <h2>Curious builder. Systems thinker. Debugger by nature.</h2>
-        <div class="readme">
-          <p>It started in 2016 with flashing custom ROMs on phones to understand how things really work beneath the surface. That curiosity evolved into a broader obsession with systems, automation, backend logic, and tools that make life easier for users and teams alike.</p>
-          <p>Over the years, I’ve built Telegram bots, cloud-connected workflows, storage and automation tools, and experiments around real problems that needed practical engineering. I learn by building, shipping, and iterating — whether the challenge is backend reliability, API design, automation, or making a system feel smooth and dependable for real users.</p>
-        </div>
-      </section>
-
-      <section id="journey" class="container section">
-        <p class="sec-label">$ git log --oneline</p>
-        <h2>From curiosity to building systems.</h2>
-        <div class="log">
-          <div class="commit">
-            <div class="meta"><span>2016</span></div>
-            <h3>Flashed my first custom ROM</h3>
-            <p>Used Linux, shell access, and device-level debugging to understand boot flows, Android internals, and how system changes affect real hardware. This was my first deep dive into how operating systems actually behave under the hood.</p>
-          </div>
-
-          <div class="commit">
-            <div class="meta"><span>2017–18</span></div>
-            <h3>Linux, hosting, and backend basics</h3>
-            <p>I started learning Linux, shell scripting, hosting workflows, and the fundamentals of backend infrastructure. That pushed me from curiosity into understanding servers, deployment, and how systems connect in the real world.</p>
-          </div>
-
-          <div class="commit">
-            <div class="meta"><span>2018–20</span></div>
-            <h3>Python + Telegram APIs + automation</h3>
-            <p>This was the period where I used Python, Telegram bot APIs, file handling, and cloud workflows to build practical automation tools like ChatGptBot, google-drive-telegram-bot, and File-Sharing-Bot. I learned how to design services that actually solve user problems and handle real inputs reliably.</p>
-          </div>
-
-          <div class="commit">
-            <div class="meta"><span>2020–22</span></div>
-            <h3>Docker, MongoDB, Redis, AWS</h3>
-            <p>I expanded into Docker, Linux environments, MongoDB, Redis, and cloud deployment patterns to make my tools more resilient and production-ready. This is where I moved from single-purpose bots to infrastructure-aware systems that needed stability and scalability.</p>
-          </div>
-
-          <div class="commit">
-            <div class="meta"><span>2022–24</span></div>
-            <h3>Python + Go + system tooling</h3>
-            <p>By this stage I was using Python for backend automation and Go for remote execution and service logic, alongside Linux and shell tooling for operations. Projects like xruncode, Terminal-Bot, and stream/search bots sharpened my understanding of command execution, automation, and system design.</p>
-          </div>
-
-          <div class="commit">
-            <div class="meta"><span>2024–26</span></div>
-            <h3>AI tools, automation, and workflow learning</h3>
-            <p>I focused on AI-related tooling, prompt-driven workflows, automation stacks, and practical experimentation with Python-based integrations and intelligent assistants. This period helped me explore how LLMs and automation tools can be applied to real workflows while keeping my engineering instincts grounded in problem solving.</p>
-          </div>
-
-          <div class="commit">
-            <div class="meta"><span>2026–30</span></div>
-            <h3>DSCE CSE'30</h3>
-            <p>Dayananda Sagar College of Engineering, Bengaluru. I’m continuing this journey by combining systems thinking, practical project experience, and stronger engineering fundamentals to build software that solves meaningful problems.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="container section">
-        <p class="sec-label">~/projects</p>
-        <h2>Things I built, deployed and kept alive.</h2>
-        <div class="projects-grid">
-          <article class="card">
-            <header><span class="lang py">Python</span><button class="copy" data-copy="git clone https://github.com/y8shas/ChatGptBot" aria-label="Copy clone command for ChatGptBot">git clone</button></header>
-            <h3><a href="https://github.com/y8shas/ChatGptBot" target="_blank" rel="noreferrer">ChatGptBot</a></h3>
-            <p>AI-powered Telegram bot with conversational flow, context awareness, and a user-friendly automation layer.</p>
-          </article>
-          <article class="card">
-            <header><span class="lang py">Python</span><button class="copy" data-copy="git clone https://github.com/y8shas/google-drive-telegram-bot" aria-label="Copy clone command for google-drive-telegram-bot">git clone</button></header>
-            <h3><a href="https://github.com/y8shas/google-drive-telegram-bot" target="_blank" rel="noreferrer">google-drive-telegram-bot</a></h3>
-            <p>Drive management bot for uploads, file retrieval, and workflow automation built around Telegram chat interactions.</p>
-          </article>
-          <article class="card">
-            <header><span class="lang py">Python</span><button class="copy" data-copy="git clone https://github.com/y8shas/File-Sharing-Bot" aria-label="Copy clone command for File-Sharing-Bot">git clone</button></header>
-            <h3><a href="https://github.com/y8shas/File-Sharing-Bot" target="_blank" rel="noreferrer">File-Sharing-Bot</a></h3>
-            <p>Content-sharing system designed for controlled access, streamlined file delivery, and practical bot-based workflows.</p>
-          </article>
-          <article class="card">
-            <header><span class="lang py">Python</span><button class="copy" data-copy="git clone https://github.com/y8shas/StreamSearchRoBot" aria-label="Copy clone command for StreamSearchRoBot">git clone</button></header>
-            <h3><a href="https://github.com/y8shas/StreamSearchRoBot" target="_blank" rel="noreferrer">StreamSearchRoBot</a></h3>
-            <p>Search and discovery bot optimized for fast lookups, media access, and user-request-driven information retrieval.</p>
-          </article>
-          <article class="card">
-            <header><span class="lang go">Go</span><button class="copy" data-copy="git clone https://github.com/y8shas/xruncode" aria-label="Copy clone command for xruncode">git clone</button></header>
-            <h3><a href="https://github.com/y8shas/xruncode" target="_blank" rel="noreferrer">xruncode</a></h3>
-            <p>Remote command execution service built in Go, focused on execution, automation, and reliable command handling.</p>
-          </article>
-          <article class="card">
-            <header><span class="lang py">Python</span><button class="copy" data-copy="git clone https://github.com/y8shas/Terminal-Bot" aria-label="Copy clone command for Terminal-Bot">git clone</button></header>
-            <h3><a href="https://github.com/y8shas/Terminal-Bot" target="_blank" rel="noreferrer">Terminal-Bot</a></h3>
-            <p>Shell-driven automation bot that executes commands remotely and surfaces output cleanly for interactive workflows.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="stack" class="container section">
-        <p class="sec-label">$ cat stack.txt</p>
-        <h2>The toolbox.</h2>
-        <div class="stack-grid">
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=python" alt="" width="24" height="24" loading="lazy" />Python</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=c" alt="" width="24" height="24" loading="lazy" />C</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=docker" alt="" width="24" height="24" loading="lazy" />Docker</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=linux" alt="" width="24" height="24" loading="lazy" />Linux</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=git" alt="" width="24" height="24" loading="lazy" />Git</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=mongodb" alt="" width="24" height="24" loading="lazy" />MongoDB</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=mysql" alt="" width="24" height="24" loading="lazy" />MySQL</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=postgres" alt="" width="24" height="24" loading="lazy" />Postgres</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=redis" alt="" width="24" height="24" loading="lazy" />Redis</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=aws" alt="" width="24" height="24" loading="lazy" />AWS</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=azure" alt="" width="24" height="24" loading="lazy" />Azure</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=gcp" alt="" width="24" height="24" loading="lazy" />GCP</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=fastapi" alt="" width="24" height="24" loading="lazy" />FastAPI</span>
-          <span class="stack-tag"><img src="https://skillicons.dev/icons?i=github" alt="" width="24" height="24" loading="lazy" />GitHub</span>
-        </div>
-      </section>
-
-      <section class="container">
-        <div class="cta">
-          <div>
-            <p class="sec-label">$ ./start_conversation.sh</p>
-            <h2>Got a problem worth solving? Let’s build it.</h2>
-          </div>
-          <a href="mailto:y8shas@gmail.com" class="primary-btn">Send a message</a>
-        </div>
-      </section>
-    </main>
-
-    <footer id="contact" class="site-footer">
-      <div class="container footer-wrap">
-        <h2>Open to collabs on meaningful tech.</h2>
-        <div class="footer-links">
-          <a href="https://github.com/y8shas" target="_blank" rel="noreferrer">github</a>
-          <a href="https://linkedin.com/in/yashasvgiri" target="_blank" rel="noreferrer">linkedin</a>
-          <a href="https://instagram.com/y8shas" target="_blank" rel="noreferrer">instagram</a>
-          <a href="mailto:y8shas@gmail.com">email</a>
-        </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Yashas V Giri — Python and C developer building automation systems, backend tools, and practical software." />
+  <meta name="theme-color" content="#ffffff" />
+  <title>Yashas V Giri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="flicker-grid" aria-hidden="true"></div>
+  <main class="page">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <h1>Hi, I'm Yashas</h1>
+        <p class="hero-description">Python and C developer building automation systems, backend tools, and reliable software.</p>
       </div>
-      <div class="container copyright">© 2026 Yashas V Giri · compiled in Bengaluru, zero warnings</div>
-    </footer>
+      <img class="avatar" src="https://github.com/y8shas.png" alt="Yashas V Giri" />
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p>It started in 2016 with flashing custom ROMs on phones to understand how things really work beneath the surface. That curiosity evolved into a long-running interest in Linux, automation, backend systems, and practical software engineering.</p>
+      <p>I build with Python and C, with experience across Docker, Redis, MongoDB, AWS, Azure, and GCP. I enjoy turning small ideas and repetitive problems into tools that are simple, useful, and reliable.</p>
+    </section>
+
+    <section class="section" id="work">
+      <h2>Work &amp; Journey</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-mark">’16</div>
+          <div class="timeline-content">
+            <div class="row"><h3>Custom ROM &amp; Linux exploration</h3><time>2016</time></div>
+            <p>Flashed custom ROMs and started learning Linux, shell access, boot flows, hosting, and device-level debugging.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-mark">’18</div>
+          <div class="timeline-content">
+            <div class="row"><h3>Python, Telegram APIs &amp; automation</h3><time>2018–20</time></div>
+            <p>Built bots and practical workflow tools with Python, Telegram APIs, file handling, and cloud integrations.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-mark">’20</div>
+          <div class="timeline-content">
+            <div class="row"><h3>Docker, databases &amp; cloud systems</h3><time>2020–22</time></div>
+            <p>Expanded into Docker, MongoDB, Redis, AWS, Linux environments, and production-focused deployment patterns.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-mark">’24</div>
+          <div class="timeline-content">
+            <div class="row"><h3>AI tools &amp; system tooling</h3><time>2024–26</time></div>
+            <p>Focused on AI integrations, automation workflows, Python services, Go tooling, and practical system experiments.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <a class="education-row" href="https://www.dsce.edu.in" target="_blank" rel="noreferrer">
+        <span class="school-logo">DS</span>
+        <span class="education-main"><strong>Dayananda Sagar College of Engineering</strong><small>Bachelor's, Computer Science &amp; Engineering</small></span>
+        <time>2026–30</time>
+      </a>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span><b>Py</b>Python</span>
+        <span><b>C</b>C</span>
+        <span><b>Go</b>Go</span>
+        <span><b>Ln</b>Linux</span>
+        <span><b>Do</b>Docker</span>
+        <span><b>Mg</b>MongoDB</span>
+        <span><b>R</b>Redis</span>
+        <span><b>AS</b>AWS</span>
+        <span><b>Az</b>Azure</span>
+        <span><b>GC</b>GCP</span>
+        <span><b>FA</b>FastAPI</span>
+        <span><b>Git</b>Git</span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <a class="project-card" href="https://github.com/y8shas/ChatGptBot" target="_blank" rel="noreferrer">
+          <div class="project-preview preview-chat"><span>AI / Telegram</span></div>
+          <div class="project-body"><div class="project-title"><h3>ChatGptBot</h3><span>↗</span></div><p>AI-powered Telegram bot with conversational context and a practical automation layer.</p><div class="tags"><span>Python</span><span>AI</span><span>Telegram</span></div></div>
+        </a>
+        <a class="project-card" href="https://github.com/y8shas/google-drive-telegram-bot" target="_blank" rel="noreferrer">
+          <div class="project-preview preview-drive"><span>Drive / Bot</span></div>
+          <div class="project-body"><div class="project-title"><h3>google-drive-telegram-bot</h3><span>↗</span></div><p>Telegram bot for Google Drive uploads, file retrieval, and automated workflows.</p><div class="tags"><span>Python</span><span>Google Drive</span><span>Telegram</span></div></div>
+        </a>
+        <a class="project-card" href="https://github.com/y8shas/File-Sharing-Bot" target="_blank" rel="noreferrer">
+          <div class="project-preview preview-files"><span>Files / Access</span></div>
+          <div class="project-body"><div class="project-title"><h3>File-Sharing-Bot</h3><span>↗</span></div><p>A controlled file-sharing system built around fast delivery and bot-based access.</p><div class="tags"><span>Python</span><span>Telegram</span></div></div>
+        </a>
+        <a class="project-card" href="https://github.com/y8shas/xruncode" target="_blank" rel="noreferrer">
+          <div class="project-preview preview-run"><span>Remote / Execute</span></div>
+          <div class="project-body"><div class="project-title"><h3>xruncode</h3><span>↗</span></div><p>Remote command execution service focused on reliable command handling and automation.</p><div class="tags"><span>Go</span><span>Linux</span><span>Automation</span></div></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2>Contact</h2>
+      <p>Open to internships, collaborations, and interesting technical problems. Feel free to reach out.</p>
+      <a class="email-button" href="mailto:y8shas@gmail.com"><span>✉</span> y8shas@gmail.com</a>
+    </section>
+  </main>
+
+  <nav class="dock" aria-label="Quick links">
+    <a href="#top" class="dock-item" aria-label="Home" title="Home">⌂</a>
+    <a href="#projects" class="dock-item" aria-label="Projects" title="Projects">⌘</a>
+    <span class="dock-divider"></span>
+    <a href="https://github.com/y8shas" target="_blank" rel="noreferrer" class="dock-item" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.69.82.58A12 12 0 0 0 12 .7Z"/></svg>
+    </a>
+    <a href="https://linkedin.com/in/yashasvgiri" target="_blank" rel="noreferrer" class="dock-item" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.34 3.94a2.34 2.34 0 1 1 0 4.68 2.34 2.34 0 0 1 0-4.68ZM3.5 10.08h3.68V21H3.5V10.08Zm5.88 0h3.53v1.49h.05c.49-.93 1.69-1.91 3.48-1.91 3.72 0 4.41 2.45 4.41 5.64V21h-3.68v-5.07c0-1.21-.02-2.77-1.69-2.77-1.69 0-1.95 1.32-1.95 2.68V21H9.38V10.08Z"/></svg>
+    </a>
+    <a href="mailto:y8shas@gmail.com" class="dock-item" aria-label="Email" title="Email">@</a>
+    <span class="dock-divider"></span>
+    <button class="dock-item theme-toggle" type="button" aria-label="Toggle theme" title="Theme"><span class="sun">☼</span><span class="moon">☾</span></button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
 </html>

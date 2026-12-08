@@ -1,20 +1,13 @@
-# Portfolio
+# Yashas V Giri — Portfolio
 
-This repository contains the personal portfolio site for Yash, built as a modern tech-themed static website.
-
-## Features
-- Dark professional landing page
-- Project showcase section
-- Tech stack chips
-- Responsive layout for mobile and desktop
-- GitHub Pages ready
-
-## Deploy to GitHub Pages
-1. Push this repository to GitHub
-2. Go to repository settings
-3. Open Pages
-4. Set source to GitHub Actions or branch deployment if needed
-5. Use the root folder for static hosting
+A personal portfolio for Yashas V Giri, built as a fast, responsive static website inspired by the Magic UI portfolio design.
 
 ## Local preview
-Open `index.html` in a browser or serve the folder with a simple static server.
+
+Open `index.html` directly, or serve the repository:
+
+```bash
+python3 -m http.server 8080
+```
+
+Then visit `http://localhost:8080`.
