@@ -1,6 +1,6 @@
 # Yashas V Giri — Portfolio
 
-A personal portfolio for Yashas V Giri, built as a fast, responsive static website inspired by the Magic UI portfolio design.
+A personal portfolio for Yashas V Giri, built as a fast, responsive static website.
 
 ## Local preview
 

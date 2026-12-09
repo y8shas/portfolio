@@ -4,38 +4,111 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Yashas V Giri — Python and C developer building automation systems, backend tools, and practical software." />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#000000" />
   <title>Yashas V Giri | Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var savedTheme = null;
+      try { savedTheme = localStorage.getItem('portfolio-theme'); } catch (error) {}
+      document.documentElement.dataset.theme = savedTheme === 'light' ? 'light' : 'dark';
+    }());
+  </script>
 </head>
 <body>
-  <div class="flickering-grid" aria-hidden="true"></div>
   <main class="page">
-    <section class="hero" id="top">
+    <section class="hero reveal" id="top">
       <div class="hero-copy">
         <p class="availability"><span></span> Available for internships &amp; collaborations</p>
-        <h1>Hi, I'm Yashas <span class="wave">👋</span></h1>
+        <h1>Hi, I'm Yashas <span class="wave" aria-hidden="true">👋</span></h1>
         <p class="hero-description">Python and C developer building automation systems, backend tools, and reliable software that solves real-world problems.</p>
         <p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-7.58 8-13a8 8 0 1 0-16 0c0 5.42 8 13 8 13Zm0-10.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg> Bengaluru, India <span class="dot-separator">·</span> CSE @ DSCE '30</p>
-        <div class="hero-links">
-          <a href="https://github.com/y8shas" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-          <a href="https://linkedin.com/in/yashasvgiri" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-          <a href="mailto:y8shas@gmail.com">Email <span>↗</span></a>
+        <div class="hero-links" aria-label="Social links">
+          <a href="https://github.com/y8shas" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://linkedin.com/in/yashasvgiri" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="mailto:y8shas@gmail.com">Email <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <img class="avatar" src="https://github.com/y8shas.png" alt="Yashas V Giri" />
+      <img class="avatar" src="https://github.com/y8shas.png" alt="Yashas V Giri" width="128" height="128" />
     </section>
 
-    <section class="section" id="about">
+    <section class="section reveal" id="about">
       <h2>About</h2>
       <p>It started in 2016 with flashing custom ROMs on phones to understand how things really work beneath the surface. That curiosity evolved into a long-running interest in Linux, automation, backend systems, and practical software engineering.</p>
       <p>I build with Python and C, and enjoy turning repetitive problems into reliable tools. I’m currently studying Computer Science &amp; Engineering at Dayananda Sagar College of Engineering in Bengaluru.</p>
     </section>
 
-    <section class="section" id="journey">
+    <section class="section reveal" id="github">
+      <h2>GitHub Activity</h2>
+      <a class="contribution-link" href="https://github.com/y8shas" target="_blank" rel="noreferrer" aria-label="View y8shas on GitHub">
+        <img class="contribution-chart" src="https://ghchart.rshah.org/a1a1a1/y8shas" alt="GitHub contribution graph for y8shas" loading="lazy" />
+      </a>
+    </section>
+
+    <section class="section reveal" id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span><img src="https://skillicons.dev/icons?i=python" alt="" loading="lazy" />Python</span>
+        <span><img src="https://skillicons.dev/icons?i=c" alt="" loading="lazy" />C</span>
+        <span><img src="https://skillicons.dev/icons?i=go" alt="" loading="lazy" />Go</span>
+        <span><img src="https://skillicons.dev/icons?i=linux" alt="" loading="lazy" />Linux</span>
+        <span><img src="https://skillicons.dev/icons?i=docker" alt="" loading="lazy" />Docker</span>
+        <span><img src="https://skillicons.dev/icons?i=mongodb" alt="" loading="lazy" />MongoDB</span>
+        <span><img src="https://skillicons.dev/icons?i=redis" alt="" loading="lazy" />Redis</span>
+        <span><img src="https://skillicons.dev/icons?i=aws" alt="" loading="lazy" />AWS</span>
+        <span><img src="https://skillicons.dev/icons?i=azure" alt="" loading="lazy" />Azure</span>
+        <span><img src="https://skillicons.dev/icons?i=gcp" alt="" loading="lazy" />GCP</span>
+        <span><img src="https://skillicons.dev/icons?i=fastapi" alt="" loading="lazy" />FastAPI</span>
+        <span><img src="https://skillicons.dev/icons?i=git" alt="" loading="lazy" />Git</span>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project-card">
+          <div class="project-preview preview-parser" aria-hidden="true"><span class="preview-icon">PDF</span></div>
+          <div class="project-body">
+            <h3>KCET Cutoff Parser &amp; College Predictor</h3>
+            <p>Python PDF parser that extracts structured college-, branch- and category-wise KCET cutoff data, served through a backend API to a frontend website. Backend deployed on an AWS EC2 Linux instance.</p>
+            <div class="tags" aria-label="Technologies"><span>Python</span><span>Flask</span><span>PDF Parsing</span><span>REST API</span><span>AWS EC2</span><span>Linux</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-preview preview-aws" aria-hidden="true"><span class="preview-icon">AWS</span></div>
+          <div class="project-body">
+            <h3>AWS Credits Tracker (Chrome Extension), Oct 2026</h3>
+            <p>Privacy-first Chrome extension showing AWS credits left, usage by day/week/month, burn rate, projected run-out date and cost by service, with no backend or telemetry. Implements AWS SigV4 signing in the browser with a least-privilege read-only IAM policy, and injects live On-Demand price badges into the EC2 launch page.</p>
+            <div class="tags" aria-label="Technologies"><span>JavaScript</span><span>Chrome Extension MV3</span><span>AWS Cost Explorer</span><span>AWS Price List API</span><span>SigV4</span><span>IAM</span></div>
+            <div class="project-links"><a class="project-link" href="https://github.com/y8shas/aws-credits-tracker" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-preview preview-n8n" aria-hidden="true"><span class="preview-icon">n8n</span></div>
+          <div class="project-body">
+            <h3>Self-Hosted n8n Automation Infrastructure</h3>
+            <p>Self-hosted n8n automation servers on AWS EC2 with Docker, running multiple independent n8n instances on a single server. Uses Cloudflare Tunnel for persistent public access and ngrok for temporary tunnelling, with webhook connectivity.</p>
+            <div class="tags" aria-label="Technologies"><span>Docker</span><span>n8n</span><span>AWS EC2</span><span>Linux</span><span>Cloudflare Tunnel</span><span>ngrok</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-preview preview-agent" aria-hidden="true"><span class="preview-icon">AI</span></div>
+          <div class="project-body">
+            <h3>Self-Hosted AI Agent Infrastructure</h3>
+            <p>Self-hosted AI agent environments (Nod by n8n Labs and OpenClaw) for personal automation, integrated with external AI model APIs, with AI-powered task execution, tool integrations and remote access through tunnelling.</p>
+            <div class="tags" aria-label="Technologies"><span>Nod by n8n Labs</span><span>OpenClaw</span><span>Docker</span><span>AWS EC2</span><span>Linux</span><span>AI APIs</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="journey">
       <h2>Experience &amp; Journey</h2>
       <div class="timeline">
         <article class="timeline-item"><div class="timeline-mark">’16</div><div class="timeline-content"><div class="row"><h3>Custom ROMs &amp; Linux exploration</h3><time>2016</time></div><p>Started exploring Android internals, Linux, shell access, hosting, and device-level debugging.</p></div></article>
@@ -45,7 +118,7 @@
       </div>
     </section>
 
-    <section class="section" id="education">
+    <section class="section reveal" id="education">
       <h2>Education</h2>
       <a class="education-row" href="https://www.dsce.edu.in" target="_blank" rel="noreferrer">
         <span class="school-logo"><img src="https://media.licdn.com/dms/image/v2/D560BAQGOZA6sDbkWEQ/company-logo_400_400/company-logo_400_400/0/1718257073634/dsce_cb_logo?e=1798070400&amp;v=beta&amp;t=goENmYjA4s3XadhH-h_SpbH1t4paKGpzlzFU0TJYYfc" alt="Dayananda Sagar College of Engineering logo" /></span>
@@ -54,64 +127,22 @@
       </a>
     </section>
 
-    <section class="section" id="skills">
-      <h2>Skills</h2>
-      <div class="skills">
-        <span><img src="https://skillicons.dev/icons?i=python" alt="" />Python</span>
-        <span><img src="https://skillicons.dev/icons?i=c" alt="" />C</span>
-        <span><img src="https://skillicons.dev/icons?i=go" alt="" />Go</span>
-        <span><img src="https://skillicons.dev/icons?i=linux" alt="" />Linux</span>
-        <span><img src="https://skillicons.dev/icons?i=docker" alt="" />Docker</span>
-        <span><img src="https://skillicons.dev/icons?i=mongodb" alt="" />MongoDB</span>
-        <span><img src="https://skillicons.dev/icons?i=redis" alt="" />Redis</span>
-        <span><img src="https://skillicons.dev/icons?i=aws" alt="" />AWS</span>
-        <span><img src="https://skillicons.dev/icons?i=azure" alt="" />Azure</span>
-        <span><img src="https://skillicons.dev/icons?i=gcp" alt="" />GCP</span>
-        <span><img src="https://skillicons.dev/icons?i=fastapi" alt="" />FastAPI</span>
-        <span><img src="https://skillicons.dev/icons?i=git" alt="" />Git</span>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <h2>Projects</h2>
-      <div class="projects">
-        <a class="project-card" href="https://github.com/y8shas/ChatGptBot" target="_blank" rel="noreferrer">
-          <div class="project-preview preview-chat"><span class="preview-icon">✳</span><span class="preview-caption">AI · TELEGRAM</span><div class="preview-glow"></div></div>
-          <div class="project-body"><div class="project-title"><h3>ChatGptBot</h3><span>↗</span></div><p>AI-powered Telegram bot with conversational context and a practical automation layer.</p><div class="tags"><span><img src="https://skillicons.dev/icons?i=python" alt="" />Python</span><span>AI</span><span>Telegram</span></div></div>
-        </a>
-        <a class="project-card" href="https://github.com/y8shas/google-drive-telegram-bot" target="_blank" rel="noreferrer">
-          <div class="project-preview preview-drive"><span class="preview-icon">▣</span><span class="preview-caption">DRIVE · AUTOMATION</span><div class="preview-glow"></div></div>
-          <div class="project-body"><div class="project-title"><h3>Google Drive Telegram Bot</h3><span>↗</span></div><p>Telegram bot for Google Drive uploads, file retrieval, and workflow automation.</p><div class="tags"><span><img src="https://skillicons.dev/icons?i=python" alt="" />Python</span><span>Google Drive</span></div></div>
-        </a>
-        <a class="project-card" href="https://github.com/y8shas/File-Sharing-Bot" target="_blank" rel="noreferrer">
-          <div class="project-preview preview-files"><span class="preview-icon">⇧</span><span class="preview-caption">FILES · SHARING</span><div class="preview-glow"></div></div>
-          <div class="project-body"><div class="project-title"><h3>File-Sharing-Bot</h3><span>↗</span></div><p>A file-sharing system designed for controlled access and streamlined bot-based delivery.</p><div class="tags"><span><img src="https://skillicons.dev/icons?i=python" alt="" />Python</span><span>Telegram</span></div></div>
-        </a>
-        <a class="project-card" href="https://github.com/y8shas/xruncode" target="_blank" rel="noreferrer">
-          <div class="project-preview preview-run"><span class="preview-icon">&gt;_</span><span class="preview-caption">REMOTE · EXECUTION</span><div class="preview-glow"></div></div>
-          <div class="project-body"><div class="project-title"><h3>xruncode</h3><span>↗</span></div><p>Remote command execution service focused on dependable automation and command handling.</p><div class="tags"><span><img src="https://skillicons.dev/icons?i=go" alt="" />Go</span><span>Linux</span><span>Automation</span></div></div>
-        </a>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <h2>Get in touch</h2>
-      <p>Open to internships, collaborations, and interesting technical problems. Feel free to reach out.</p>
-      <a class="email-button" href="mailto:y8shas@gmail.com"><span>✉</span> y8shas@gmail.com</a>
-    </section>
-    <footer>© 2026 Yashas V Giri <span>Built with curiosity in Bengaluru</span></footer>
+    <footer>
+      <div class="footer-links" aria-label="Footer social links"><a href="https://github.com/y8shas" target="_blank" rel="noreferrer">GitHub</a><a href="https://linkedin.com/in/yashasvgiri" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:y8shas@gmail.com">Email</a></div>
+      <span>© 2026 Yashas V Giri · Bengaluru</span>
+    </footer>
   </main>
 
   <nav class="dock" aria-label="Quick links">
-    <a href="#top" class="dock-item" aria-label="Home" title="Home"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg></a>
-    <a href="#projects" class="dock-item" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/></svg></a>
+    <a href="#top" class="dock-item" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg></a>
+    <a href="#projects" class="dock-item" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/></svg></a>
     <span class="dock-divider"></span>
-    <a href="https://github.com/y8shas" target="_blank" rel="noreferrer" class="dock-item" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .7a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.69.82.58A12 12 0 0 0 12 .7Z"/></svg></a>
-    <a href="https://linkedin.com/in/yashasvgiri" target="_blank" rel="noreferrer" class="dock-item" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5.34 3.94a2.34 2.34 0 1 1 0 4.68 2.34 2.34 0 0 1 0-4.68ZM3.5 10.08h3.68V21H3.5V10.08Zm5.88 0h3.53v1.49h.05c.49-.93 1.69-1.91 3.48-1.91 3.72 0 4.41 2.45 4.41 5.64V21h-3.68v-5.07c0-1.21-.02-2.77-1.69-2.77-1.69 0-1.95 1.32-1.95 2.68V21H9.38V10.08Z"/></svg></a>
-    <a href="mailto:y8shas@gmail.com" class="dock-item" aria-label="Email" title="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 8L4 7v10h16V7l-8 6Zm0-2 7-5H5l7 5Z"/></svg></a>
+    <a href="https://github.com/y8shas" target="_blank" rel="noreferrer" class="dock-item" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.41-4.04-1.41-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1-.32 3.3 1.23A11.5 11.5 0 0 1 12 6.1c1.02 0 2.04.14 3 .41 2.28-1.55 3.29-1.23 3.29-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.69.82.58A12 12 0 0 0 12 .7Z"/></svg></a>
+    <a href="mailto:y8shas@gmail.com" class="dock-item" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.5 3 7.5 5 7.5-5V7l-7.5 5L4.5 7v1Z"/></svg></a>
     <span class="dock-divider"></span>
-    <button class="dock-item theme-toggle" type="button" aria-label="Toggle theme" title="Theme"><span class="sun">☼</span><span class="moon">☾</span></button>
+    <button class="dock-item theme-toggle" type="button" aria-label="Toggle theme" title="Theme"><span class="sun" aria-hidden="true">☼</span><span class="moon" aria-hidden="true">☾</span></button>
   </nav>
+
   <script src="script.js"></script>
 </body>
 </html>
